@@ -34,3 +34,17 @@ Author
 
 Tebogo Socks
 Finance & Banking Student | Data Analytics with Python
+## Project Visualizations
+Goverment Final Consumption Trend.png
+Inflation (CPI).png
+Inflation (CPIT).png
+Inflation (CPIXA).png
+Interest Rates.png
+
+Exchange Rate (EUR).png
+Exchange rate (CNY).png
+Exchange rate (UK).png
+Exchange rate (ZAR).png
+Exchange rate (usd).png
+
+
